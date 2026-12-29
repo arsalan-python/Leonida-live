@@ -1,0 +1,76 @@
+{
+  "version": 1798524939428,
+  "updatedAt": "2026-12-29T06:15:39.428Z",
+  "settings": {
+    "sandboxEnabled": true,
+    "debugForcedOff": true,
+    "defaultMasterVol": 0.85,
+    "defaultSfxVol": 0.9,
+    "defaultEngineVol": 0.8,
+    "startingCash": 1600,
+    "policeAggression": 1.6
+  },
+  "share": {
+    "officialGameUrl": "",
+    "directApkUrl": "",
+    "qrPath": "config/share-qr.png",
+    "qrHash": ""
+  },
+  "sfx": {
+    "pistol": {
+      "path": "assets/sfx/pistol.mp3",
+      "hash": "5c21e79c40737658-97e0",
+      "gain": 1
+    },
+    "shotgun": {
+      "path": "assets/sfx/shotgun.mp3",
+      "hash": "44c66a6a011f6e04-17400",
+      "gain": 1
+    },
+    "rifle": {
+      "path": "assets/sfx/rifle.mp3",
+      "hash": "b05ee77b6187b694-c3eb",
+      "gain": 1
+    },
+    "engine_normal": {
+      "path": "assets/sfx/engine_normal.mp3",
+      "hash": "e35e0b7281710b78-bd60",
+      "gain": 1
+    },
+    "engine_sport": {
+      "path": "assets/sfx/engine_sport.mp3",
+      "hash": "af585f80bcecb770-9fcbc",
+      "gain": 1
+    },
+    "horn": {
+      "path": "assets/sfx/horn.mp3",
+      "hash": "cbbad2a1b889ab7f-8924",
+      "gain": 1
+    },
+    "crash": {
+      "path": "assets/sfx/crash.mp3",
+      "hash": "112447ab28039ded-7e88",
+      "gain": 1
+    },
+    "explosion": {
+      "path": "assets/sfx/explosion.mp3",
+      "hash": "beeb1d13c773cc23-23640",
+      "gain": 1
+    },
+    "siren": {
+      "path": "assets/sfx/siren.mp3",
+      "hash": "71c6f7365f4faec5-907d6",
+      "gain": 1
+    },
+    "cash": {
+      "path": "assets/sfx/cash.mp3",
+      "hash": "58f5b6e344a2d282-18e5e",
+      "gain": 1
+    },
+    "wasted": {
+      "path": "assets/sfx/wasted.mp3",
+      "hash": "3756db197acb85c1-1e784",
+      "gain": 1
+    }
+  }
+}
